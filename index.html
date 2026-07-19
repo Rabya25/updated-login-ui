@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Rubik:ital,wght@0,300..900;1,300..900&family=Tangerine:wght@400;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "Rubik", sans-serif;
+        }
+
+        body {
+            background-color: rgb(17 24 17);
+        }
+
+        .main {
+            height: 500px;
+            width: 650px;
+            position: relative;
+            background-color: rgb(11 14 6);
+            justify-self: center;
+            margin-top: 65px;
+            border-radius: 20px;
+            background-image: url("img.jpg");
+            background-size: 50% 100%;
+            background-repeat: no-repeat;
+        }
+
+        .main::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            background-color: black;
+            background: linear-gradient(to right, transparent 0%, #0b0e06 100%);
+            width: 50%;
+            height: 100%;
+            /* opacity: 0.4; */
+            border-radius: 20px 0px 0px 20px;
+        }
+
+
+        .log {
+            margin: 100px 100px 60px 440px;
+            font-size: 30px;
+            height: 10px;
+            color: white;
+            position: absolute;
+            cursor: none;
+        }
+
+        .st {
+            border-style: hidden;
+            border-bottom-style: double;
+            padding: 5px;
+            background-color: rgb(11 14 6);
+            width: 210px;
+        }
+
+        .email {
+            margin: 200px 0px 0px 380px;
+        }
+
+        .pa {
+            display: flex;
+            position: relative;
+        }
+
+        .pass {
+            margin: 30px 0px 0px 380px;
+        }
+
+        .btn-f {
+            font-size: 11px;
+            height: 5px;
+            border-style: none;
+            margin: 36px 0px 0px 510px;
+            background-color: rgb(11 14 6);
+            color: orange;
+            position: absolute;
+            cursor: pointer;
+        }
+
+        .btn {
+            margin: 25px 0px 0px 380px;
+            height: 30px;
+            width: 220px;
+            border-radius: 5px;
+            background-color: #ffa500;
+            color: #0b0e06;
+            border-style: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #c27f02;
+        }
+
+        p {
+            font-size: 11px;
+            margin: 115px 0px 0px 422px;
+            color: white;
+        }
+
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="bg"></div>
+        <div class="log">Login</div>
+        <input type="text" class="st email" placeholder="Email">
+        <div class="pa">
+            <input type="text" class="st pass" placeholder="Password">
+            <button class="btn-f">Forgot password?</button>
+        </div>
+        <button class="btn">Login</button>
+        <p>Don't have account? <a href="#">Sign up</a></p>
+    </div>
+</body>
+
+</html>
